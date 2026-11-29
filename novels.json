@@ -790,5 +790,17 @@
     "start_bundle_chapter": 1,
     "total_chapters": 1099,
     "description": "Imported novel: Dual Cultivation God Returns."
+  },
+  {
+    "id": "re-awakening-i-became-a-pay-to-win-boss-monster",
+    "title": "Re Awakening I Became A Pay To Win Boss Monster",
+    "author": "Web Novel",
+    "cover_url": "https://images.novelping.com/novel/re-awakening-i-became-a-pay-to-win-boss-monster.jpg",
+    "source_url": "https://novelping.com/book/re-awakening-i-became-a-pay-to-win-boss-monster",
+    "data_path": "data/re-awakening-i-became-a-pay-to-win-boss-monster/",
+    "bundled_file": "chapters_1_50.json",
+    "start_bundle_chapter": 1,
+    "total_chapters": 1038,
+    "description": "Imported novel: Re Awakening I Became A Pay To Win Boss Monster."
   }
 ]
