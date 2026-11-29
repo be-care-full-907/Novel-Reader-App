@@ -778,5 +778,17 @@
     "start_bundle_chapter": 1,
     "total_chapters": 3059,
     "description": "Imported novel: Dragon Marked War God."
+  },
+  {
+    "id": "dual-cultivation-god-returns",
+    "title": "Dual Cultivation God Returns",
+    "author": "Web Novel",
+    "cover_url": "https://images.novelping.com/novel/dual-cultivation-god-returns.jpg",
+    "source_url": "https://novelping.com/book/dual-cultivation-god-returns",
+    "data_path": "data/dual-cultivation-god-returns/",
+    "bundled_file": "chapters_1_50.json",
+    "start_bundle_chapter": 1,
+    "total_chapters": 1099,
+    "description": "Imported novel: Dual Cultivation God Returns."
   }
 ]
