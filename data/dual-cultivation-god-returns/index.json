@@ -147,6 +147,13 @@
       "end_chapter": 1050,
       "chapter_count": 50,
       "updated_at": "2026-11-29T09:23:37Z"
+    },
+    {
+      "bundle_file": "chapters_1051_1099.json",
+      "start_chapter": 1051,
+      "end_chapter": 1099,
+      "chapter_count": 49,
+      "updated_at": "2026-11-29T09:24:09Z"
     }
   ]
 }
