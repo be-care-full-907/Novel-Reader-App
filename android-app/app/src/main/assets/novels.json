@@ -802,5 +802,17 @@
     "start_bundle_chapter": 1,
     "total_chapters": 1038,
     "description": "Imported novel: Re Awakening I Became A Pay To Win Boss Monster."
+  },
+  {
+    "id": "let-me-game-in-peace",
+    "title": "Let Me Game In Peace",
+    "author": "Web Novel",
+    "cover_url": "https://images.novelping.com/novel/let-me-game-in-peace.jpg",
+    "source_url": "https://novelping.com/book/let-me-game-in-peace",
+    "data_path": "data/let-me-game-in-peace/",
+    "bundled_file": "chapters_1_50.json",
+    "start_bundle_chapter": 1,
+    "total_chapters": 1905,
+    "description": "Imported novel: Let Me Game In Peace."
   }
 ]
