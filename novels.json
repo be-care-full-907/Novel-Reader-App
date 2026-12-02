@@ -814,5 +814,17 @@
     "start_bundle_chapter": 1,
     "total_chapters": 1905,
     "description": "Imported novel: Let Me Game In Peace."
+  },
+  {
+    "id": "complete-martial-arts-attributes",
+    "title": "Complete Martial Arts Attributes",
+    "author": "Web Novel",
+    "cover_url": "https://images.novelping.com/novel/complete-martial-arts-attributes.jpg",
+    "source_url": "https://novelping.com/book/complete-martial-arts-attributes",
+    "data_path": "data/complete-martial-arts-attributes/",
+    "bundled_file": "chapters_1_50.json",
+    "start_bundle_chapter": 1,
+    "total_chapters": 4999,
+    "description": "Imported novel: Complete Martial Arts Attributes."
   }
 ]
