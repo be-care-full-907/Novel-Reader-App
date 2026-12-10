@@ -308,6 +308,13 @@
       "end_chapter": 2200,
       "chapter_count": 50,
       "updated_at": "2026-12-10T15:30:53Z"
+    },
+    {
+      "bundle_file": "chapters_2201_2250.json",
+      "start_chapter": 2201,
+      "end_chapter": 2250,
+      "chapter_count": 50,
+      "updated_at": "2026-12-10T15:31:29Z"
     }
   ]
 }
